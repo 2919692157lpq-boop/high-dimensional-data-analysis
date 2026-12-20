@@ -19,10 +19,10 @@
 
 [scikit-learn 的数据泄漏实例](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage)可用于检查筛选和评分顺序。它是实现参考，学术论证以原始论文为主。
 
-## 老师发放材料后
+## 课程资料与版本
 
 由组长对照原件，记录资料名、版本、指定阅读章节、实验参数和交付要求。公开仓库中只放允许公开的链接和笔记。未授权公开的原件保存在 `references/local/` 或课程平台。
 
 | 收到日期 | 资料及定位 | 新增要求 | 影响的文件与处理结果 |
 | --- | --- | --- | --- |
-| 待发放 | A06 配套资料 | 待确认 | 目前保留预实验，后续在当周 checkpoint 说明差异 |
+| 2026-12-20 | A06 任务书第 2–4 页、论文模板及 Notebook | 两条研究路线、六行证据、分层留出与三次检查 | [正式文献清单](../course/reading.md)、[实验说明](../course/README.md)、[交付检查](../checkpoints/course.md) |
