@@ -1,0 +1,21 @@
+# Python 和本机环境
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.env
+.env.*
+
+# 课程资料和个人信息留在本地
+references/local/
+选题表*.xlsx
+~$*
+*.aux
+*.synctex.gz
+.DS_Store
+Thumbs.db
