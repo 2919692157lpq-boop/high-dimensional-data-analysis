@@ -4,6 +4,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import numpy as np
 from matplotlib.font_manager import fontManager
 from matplotlib.patches import Ellipse
 
@@ -16,6 +17,40 @@ INK, MUTED, A, B = "#152F44", "#52697A", "#B63E1F", "#00756D"
 
 def label(zh, en):
     return zh if chinese else en
+
+
+def plot_audit(path, summary, repeats):
+    """同一批模型在两套试卷上评分，两个面板共用纵轴。"""
+    p, a, b, fresh_a, fresh_b = np.asarray(summary).T[:5]
+    fig, panels = plt.subplots(1, 2, figsize=(11, 4.7), sharey=True)
+    fig.subplots_adjust(left=.075, right=.97, top=.72, bottom=.21, wspace=.12)
+    fig.text(.044, .895, label("同一模型换一套试卷，高分还在吗？", "Do high scores transfer to fresh data?"),
+             color=INK, fontsize=17, weight="bold")
+    titles = [label("原交叉验证留出折", "Original held-out folds"),
+              label("独立生成的新试卷", "Independent test samples")]
+    for ax, title, sa, sb in zip(panels, titles, [a, fresh_a], [b, fresh_b]):
+        ax.set_title(title, loc="left", color=INK, weight="bold", fontsize=13, pad=9)
+        ax.set_xscale("log")
+        ax.set_xticks(p, labels=[str(int(n)) for n in p])
+        ax.set_xlim(7, 7900)
+        ax.minorticks_off()
+        ax.set_ylim(.435, .805)
+        ax.set_yticks([.45, .50, .55, .60, .65, .70, .75, .80],
+                      labels=[f"{t}%" for t in range(45, 81, 5)])
+        ax.grid(axis="y", color="#E6EDF0")
+        ax.axhline(.5, ls="--", lw=1.5, color=MUTED)
+        ax.spines[:].set_visible(False)
+        ax.tick_params(length=0, labelsize=10, colors=MUTED, pad=7)
+        ax.plot(p, sa, "o-", lw=2.5, color=A, ms=7, label=label("A  全表先筛", "A  All data"))
+        ax.plot(p, sb, "s--", lw=2.1, color=B, ms=5, label=label("B  仅训练筛", "B  Train only"))
+    handles, names = panels[0].get_legend_handles_labels()
+    fig.legend(handles, names, loc="upper right", bbox_to_anchor=(.982, .979),
+               ncol=2, columnspacing=1.5, frameon=False, fontsize=11)
+    fig.text(.51, .055, label(f"候选特征数 p（对数刻度）    各点为 {repeats} 次重复的平均准确率，灰虚线表示 50%",
+                               f"Candidate features (log scale)    Mean accuracy over {repeats} runs, baseline 50%"),
+             ha="center", color=MUTED, fontsize=11)
+    fig.savefig(path, dpi=160, facecolor="white")
+    plt.close(fig)
 
 
 def plot_paths(path):

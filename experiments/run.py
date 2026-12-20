@@ -1,6 +1,7 @@
 """A06 预实验：用同一批随机试卷对照两种特征筛选时机。"""
 
 import csv
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 import numpy as np
@@ -29,14 +30,20 @@ def compare(x, y, splits):
     return a.mean(), b.mean()
 
 
+def make_trial(seed):
+    """让原预实验和独立验证共用相同的试卷、标签与分折索引。"""
+    rng = np.random.default_rng(seed)
+    y = rng.integers(0, 2, size=N)
+    x = rng.standard_normal((N, max(DIMENSIONS)))
+    # KFold 不按标签分层。每次重复内，所有维数、两条路径共用划分。
+    splits = list(KFold(FOLDS, shuffle=True, random_state=seed).split(x))
+    return x, y, splits
+
+
 def simulate():
     rows = []
     for seed in range(SEED, SEED + REPEATS):
-        rng = np.random.default_rng(seed)
-        y = rng.integers(0, 2, size=N)
-        x = rng.standard_normal((N, max(DIMENSIONS)))
-        # KFold 不按标签分层。每次重复内，所有维数、两条路径共用划分。
-        splits = list(KFold(FOLDS, shuffle=True, random_state=seed).split(x))
+        x, y, splits = make_trial(seed)
         for p in DIMENSIONS:
             a, b = compare(x[:, :p], y, splits)
             if p == K and not np.isclose(a, b):
@@ -52,6 +59,12 @@ def write_csv(path, header, rows):
         writer.writerows(rows)
 
 
+def as_percent(rate):
+    """与汇总表的小数精度及论文中的四舍五入规则一致。"""
+    value = Decimal(f"{rate:.6f}") * 100
+    return f'{value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)}%'
+
+
 def main():
     results = ROOT / "results"
     results.mkdir(exist_ok=True)
@@ -62,7 +75,7 @@ def main():
         a, b = scores.mean(axis=0)
         sa, sb = scores.std(axis=0, ddof=1)
         summary.append((p, a, b, sa, sb))
-        print(f"p={p:4d}  A={a:.2%}  B={b:.2%}")
+        print(f"p={p:4d}  A={as_percent(a)}  B={as_percent(b)}")
 
     write_csv(results / "trials.csv", ["seed", "p", "accuracy_A", "accuracy_B"],
               [(s, p, round(a, 6), round(b, 6)) for s, p, a, b in rows])

@@ -6,7 +6,15 @@
 | --- | --- | --- | --- |
 | 启动周 | 2919692157lpq-boop | 确定 A06 和组内分工，组织建立公开协作仓库 | [项目说明](README.md)、[启动周记录](checkpoints/01-kickoff.md) |
 
-本次仓库初始化、预实验脚本、图表和文档草稿由 Codex 辅助完成。后续阅读、复核、修改和答辩准备，按组员实际完成情况补记。
+## 启动周材料的来源
+
+本周由组长确定课题、分工和交付要求。以下内容由 Codex 根据组长安排辅助整理，供小组复核。
+
+- 文献与写作包括[文献对照表](references/README.md)、[两篇研究笔记](references/reading-notes.md)、[小论文初稿](paper/draft.md)和[启动周报告](checkpoints/01-kickoff.md)。
+- 实验工作包括[模拟与复现脚本](experiments/README.md)、[两套试卷的配对结果](results/audit-summary.csv)和[单轮核算示例](experiments/walkthrough.md)。
+- 汇报准备包括[配图与逐页建议](slides/README.md)和[试讲及问题清单](defense/README.md)。
+
+成员个人阅读、改稿、试讲、PPT 制作及流程图复核均按实际完成情况另记。当前没有收到 PPT 成品或流程图复核反馈。
 
 ## 后续怎么记
 
