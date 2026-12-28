@@ -21,7 +21,9 @@ Codex 核对了课程数据结构，搭建本地实验环境，补充记录、�
 
 ## 当前协作安排
 
-[引文核验任务 #1](https://github.com/2919692157lpq-boop/high-dimensional-data-analysis/issues/1) 已指派给 [luojing-lj](https://github.com/luojing-lj)，范围为第 2 至 6 篇。第 1 篇由组长核对。第 4 页流程图由 lyc64005 在 PPT 试放时一并检查。收到实际反馈后，再将相应工作登记到上表。
+[引文核验任务 #1](https://github.com/2919692157lpq-boop/high-dimensional-data-analysis/issues/1) 已指派给 [luojing-lj](https://github.com/luojing-lj)，范围为第 2 至 6 篇。第 1 篇由组长核对。
+
+[PPT 制作与试放任务 #2](https://github.com/2919692157lpq-boop/high-dimensional-data-analysis/issues/2) 已指派给 [lyc64005](https://github.com/lyc64005)。请按[制作说明](slides/README.md)核对第 4 页流程图、图表单位和答对份数。收到改稿和试放反馈后，按实际页码及版本登记贡献。
 
 ## 后续怎么记
 
