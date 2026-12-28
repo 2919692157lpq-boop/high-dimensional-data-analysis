@@ -27,9 +27,9 @@
 
 | 成员 | 负责内容 | 交付与衔接 |
 | --- | --- | --- |
-| [2919692157lpq-boop](https://github.com/2919692157lpq-boop)（组长） | 主持选题、梳理文献和老师的材料，负责实验、分析、绘图及小论文写作 | 每周汇总 checkpoint 和贡献记录，给 PPT 负责人提供图、图注和结论，统稿并主讲答辩 |
-| [lyc64005](https://github.com/lyc64005) | 制作汇报 PPT | 根据[逐页提纲](slides/README.md)排版，将图表和结论整理成可编辑的 `.pptx`，论文定稿后同步最终数字 |
-| [luojing-lj](https://github.com/luojing-lj) | 复核 PPT 的流程图页 | 看一次两个实线圈是否标对，向组长反馈“位置正确”或指出需改的位置即可，组长记录反馈 |
+| [2919692157lpq-boop](https://github.com/2919692157lpq-boop)（组长） | 负责实验、分析、绘图与论文写作，核对第 1 篇并对照原文确认其余引文的取舍 | 每周汇总 checkpoint 和贡献记录，给 PPT 负责人提供图、图注和结论，统稿并主讲答辩 |
+| [lyc64005](https://github.com/lyc64005) | 制作汇报 PPT | 按[逐页提纲](slides/README.md)修改并试放可编辑的 `.pptx`，检查第 4 页两个实线圈，定稿时同步图表和数字 |
+| [luojing-lj](https://github.com/luojing-lj) | 核验小论文引用的第 2 至 6 篇文献 | 按[核验任务 #1](https://github.com/2919692157lpq-boop/high-dimensional-data-analysis/issues/1)逐篇对照原文与证据表，交回页码或图号、依据及修改意见 |
 
 上表是任务安排。[个人贡献](CONTRIBUTIONS.md)按实际完成的工作和证据登记，包括线下反馈和 PPT 修改。
 

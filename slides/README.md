@@ -13,4 +13,4 @@
 
 图中色彩与课程实验一致，A 为青色圆点，B 为橙色方点。旧稿里 75% 的数字和 5,000 列的曲线不用于正式结果页。
 
-第 4 页排好后请 [luojing-lj](https://github.com/luojing-lj) 只核对一次两处实线圈，口头反馈即可。组长记入[个人贡献](../CONTRIBUTIONS.md)。[试讲时间安排](../defense/README.md)供最后一周排练。
+试放时请 [lyc64005](https://github.com/lyc64005) 一并核对第 4 页两处实线圈。第 3 页涉及的文献若有[核验修订](https://github.com/2919692157lpq-boop/high-dimensional-data-analysis/issues/1)，由组长确认后同步到演示稿。[试讲时间安排](../defense/README.md)供最后一周排练。

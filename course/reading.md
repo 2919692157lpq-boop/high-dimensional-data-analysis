@@ -2,10 +2,12 @@
 
 [证据表草稿](evidence-draft.csv)保留六行，顺序和本页一致。前五栏用于定位，最后一栏等本人打开原文、核实作者的说法后再写。表中概括来自 AI 辅助检索，不代表小组成员已完成阅读。
 
+[核验任务 #1](https://github.com/2919692157lpq-boop/high-dimensional-data-analysis/issues/1) 由 luojing-lj 负责，范围为第 2 至 6 篇。每篇反馈一行，写明实读页码或图号、依据和修改建议。第 1 篇由组长核对。个人笔记和带学号的材料留在组内。
+
 ## 路线一　测试标签怎样影响被选中的列
 
 1. [Ambroise 与 McLachlan，图 5 及讨论](https://pmc.ncbi.nlm.nih.gov/articles/PMC124442/)。找到保留 128 个基因的点，再对照 CV1IE、CV10E 和 .632+。记录每种误差估计是否重新运行基因筛选。原始类别数量是 40 和 22，不能直接套用这次实验的均衡基线。
-2. [Vabalas 等，图 4A、5A 和 8B](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224365)。先在图 4A 和 5A 找到横轴变化的量，再去图 8B 核对 50 个样本中的 40/10 划分。图 8B 衡量组间差异，不要把纵轴写成准确率。
+2. [Vabalas 等，图 4A、5A 和 8B](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224365)。先在图 4A 和 5A 找到横轴变化的量，再去图 8B 核对 50 个样本中的 40/10 划分。核对[图 8B 的图注](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224365#pone-0224365-g008)所说的平均 t 统计量，区分它与原始均值差、分类准确率。
 3. [Kapoor 与 Narayanan，L1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/)。对照[本组流程图](paths.png)的分层、筛选、模型拟合和评分四步。分别记录每步是否使用测试标签、是否会改变入选特征。
 
 ## 路线二　验证结果还能用来决定什么

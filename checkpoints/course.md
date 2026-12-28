@@ -16,7 +16,8 @@
 
 - [ ] 记录本人的预测、理由及能推翻它的结果。说明预实验和本次课程实验各用什么数据。
 - [ ] 查看 p = 20、种子 17 的 A 和 B。逐项检查测试分母为 80，核对同一轮筛选人数与重叠人数。
-- [ ] 记录一次真实检索的日期、平台、词组和文章取舍理由。逐篇核对[六行草稿](../course/evidence-draft.csv)。
+- [ ] luojing-lj 对照原文复核[六行草稿](../course/evidence-draft.csv)中第 2 至 6 篇，按[任务 #1](https://github.com/2919692157lpq-boop/high-dimensional-data-analysis/issues/1)反馈依据及修订意见。
+- [ ] 组长负责第 1 篇，结合反馈确认最终引文，按本人实际检索记录日期、平台、词组和取舍理由。
 - [ ] 结合本人试验更新[周报](TEMPLATE.md)和[贡献](../CONTRIBUTIONS.md)。组员反馈及 PPT 版本有证据后再记。
 
 ## 交付前复核
